@@ -1,0 +1,29 @@
+/* Mera Image Compressor – admin styles */
+.vigic-wrap { max-width: 1100px; }
+.vigic-header { background: #0d0d0d; color: #fff; padding: 22px 26px; border-radius: 8px; border-left: 6px solid #e10600; margin: 12px 0 16px; }
+.vigic-header h1 { color: #fff; margin: 0 0 6px; padding: 0; font-size: 24px; }
+.vigic-header p { margin: 0; color: #ddd; font-size: 14px; }
+.vigic-header strong { color: #ff3b30; }
+.vigic-engine { color: #555; margin: 0 0 12px; }
+.vigic-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-bottom: 16px; }
+.vigic-stat { background: #fff; border: 1px solid #e5e5e5; border-radius: 8px; padding: 14px; text-align: center; }
+.vigic-num { display: block; font-size: 22px; font-weight: 700; color: #0d0d0d; }
+.vigic-label { display: block; font-size: 12px; color: #666; margin-top: 4px; }
+.vigic-stat-saved .vigic-num, .vigic-stat-optimized .vigic-num { color: #e10600; }
+.vigic-card { background: #fff; border: 1px solid #e5e5e5; border-radius: 8px; padding: 6px 22px 16px; margin-bottom: 16px; }
+.vigic-btn.button, .vigic-btn.button-primary, .wrap .vigic-btn { background: #e10600 !important; border-color: #b30500 !important; color: #fff !important; }
+.vigic-btn:hover { background: #b30500 !important; }
+.vigic-btn:disabled { opacity: .5; }
+#vigic-reset { margin-left: 10px; }
+.vigic-progress { height: 12px; background: #f0f0f0; border-radius: 6px; overflow: hidden; }
+.vigic-bar { height: 100%; width: 0; background: #e10600; transition: width .3s; }
+.vigic-log { max-height: 260px; overflow: auto; font-size: 12px; margin-left: 20px; }
+.vigic-log li { margin: 2px 0; }
+.vigic-muted { color: #777; font-size: 12px; }
+.vigic-err { color: #b30500; font-size: 12px; }
+.vigic-s-optimized { color: #1a7f37; }
+.vigic-s-already_small { color: #555; }
+.vigic-s-partial { color: #b26b00; }
+.vigic-s-error { color: #b30500; }
+.vigic-s-pending { color: #777; }
+.column-vigic { width: 210px; }
